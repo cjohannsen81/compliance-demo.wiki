@@ -28,3 +28,10 @@ Now feel free to check your compliance.
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/07_Check_Compliance.png)
 
+When you want to import a new profile you can find them under /profiles. Please click Compliance on the left and "Add Profile" on the top right.
+
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/08_Add_Profile.png)
+
+Now you have a new Chef Compliance Profile available.
+
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/09_Import_Profile.png)
