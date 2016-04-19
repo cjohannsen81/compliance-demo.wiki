@@ -24,7 +24,7 @@ After adding the first node you can check the Connectivity using the button on t
 
 Please do the same with the windows node using WinRM (192.168.1.12).
 
-![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/06_Add_Node.png)
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/06_Add_Windows_Node.png)
 
 Now feel free to check your compliance.
 
