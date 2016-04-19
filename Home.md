@@ -28,12 +28,16 @@ Please do the same with the windows node using WinRM (192.168.1.12).
 
 Now feel free to check your compliance.
 
-![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/07_Check_Compliance.png)
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/07_Scans.png)
+
+Let´s see the results of an immediate scan.
+
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/08_Scans_result.png)
 
 When you want to import a new profile you can find them under /profiles. Please click Compliance on the left and "Add Profile" on the top right.
 
-![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/08_Add_Profile.png)
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/09_Add_Profile.png)
 
 Now you have a new Chef Compliance Profile available.
 
-![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/09_Import_Profile.png)
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/10_Import_Profile.png)
