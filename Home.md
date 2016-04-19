@@ -8,4 +8,4 @@ When the environment is up and running, login is possible using "vagrant" as use
 
 When you´re logged in you can start the Firefox Browser and enter the IP (192.168.1.10) of the Chef Compliance Server as URL.
 
-![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/02_Configure_Compliance.png)
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/02_Create_Admin.png)
