@@ -14,6 +14,25 @@ Now you can login with you new username and password.
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/03_Compliance_Login.png)
 
-As the first step you have to add the nodes to check (1 Ubuntu, 1 Windows).
+As the first step you have to add the nodes you want to check (192.168.1.11). Please name your environment like you want ("Test" for example) and ensure that the **username is "vagrant" and the password is "vagrant"** for both machines.
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/04_Add_Linux_Node.png)
+
+After adding the first node you can check the Connectivity using the button on the top of the page.
+
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/05_Check_Connection_Linux.png)
+
+Now you can go ahead with the windows node (192.168.1.12).
+
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/06_Add_Node.png)
+
+And also check it´s connectivity.
+
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/07_Check_Compliance.png)
+
+Now you can run your checks against the nodes.
+
+![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/07_Check_Compliance.png)
+
+
+
