@@ -6,7 +6,7 @@ When the environment is up and running, login is possible using "vagrant" as use
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/01_Compliance_Login.png)
 
-When you´re logged in you can start the Firefox Browser and enter the IP (192.168.1.10) of the Chef Compliance Server as URL. After accepting the EULA you are now able to set a user account.
+When you´re logged in you can start the Firefox Browser and enter the IP (192.168.100.20) of the Chef Compliance Server as URL. After accepting the EULA you are now able to set a user account.
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/02_Create_Admin.png)
 
@@ -14,7 +14,7 @@ Now you can login with you new username and password.
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/03_Compliance_Login.png)
 
-As the first step you have to add the nodes you want to check (192.168.1.11). Please name your environment like you want ("Test" for example) and ensure that the **username is "vagrant" and the password is "vagrant"** for both machines.
+As the first step you have to add the nodes you want to check (192.168.100.30). Please name your environment like you want ("Test" for example) and ensure that the **username is "vagrant" and the password is "vagrant"** for both machines.
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/04_Add_Linux_Node.png)
 
@@ -22,7 +22,7 @@ After adding the first node you can check the Connectivity using the button on t
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/05_Check_Connection_Linux.png)
 
-Please do the same with the windows node using WinRM (192.168.1.12).
+Please do the same with the windows node using WinRM (192.168.100.40).
 
 ![ScreenShot](https://raw.github.com/cjohannsen81/compliance-demo/master/images/06_Add_Windows_Node.png)
 
